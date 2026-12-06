@@ -26,6 +26,9 @@ export const navegacion = [
 export const inicio = {
   antetitulo: 'Déjeme ayudar a que su negocio',
   lema: 'Crezca y agilice procesos',
+  // Botón "Ver currículum" de la portada
+  curriculumUrl:
+    'https://1drv.ms/b/c/D8C1E0BAAA79AF6B/IQDbVjwzy-jCQpkLniUSL5PGAfxGQ2UKlEENYcZ3YcyycCE?e=pm3g7d',
   acercaDe: {
     saludo: 'Mi nombre es Diego Gomez',
     texto:

@@ -22,7 +22,7 @@ export default function Inicio() {
         <p className="hero__ante">{inicio.antetitulo}</p>
         <h2 className="hero__lema">{inicio.lema}</h2>
         <div className="acciones">
-          <a className="boton" href="#curriculum">
+          <a className="boton" href={inicio.curriculumUrl} target="_blank" rel="noopener">
             Ver currículum
           </a>
           <a className="boton boton--borde" href="projects.html">

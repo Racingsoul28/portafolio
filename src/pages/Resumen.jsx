@@ -1,4 +1,4 @@
-import { resumen } from '../data.jsx'
+import { resumen, inicio } from '../data.jsx'
 import Seccion from '../components/Seccion.jsx'
 import LineaTiempo from '../components/LineaTiempo.jsx'
 import Grupos from '../components/Grupos.jsx'
@@ -6,7 +6,7 @@ import { IconoPdf } from '../components/Iconos.jsx'
 
 export default function Resumen() {
   const botonCurriculum = (
-    <a className="boton boton--chico" href={resumen.curriculumUrl} target="_blank" rel="noopener">
+    <a className="boton boton--chico" href={inicio.curriculumUrl} target="_blank" rel="noopener">
       <IconoPdf />
       Ver currículum
     </a>

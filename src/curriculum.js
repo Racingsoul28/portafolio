@@ -8,7 +8,7 @@ export const curriculum = {
     { etiqueta: 'Idiomas', valor: 'Inglés avanzado' },
   ],
   descripcion: [
-    'Soy un profesional con más de 3 años de experiencia, apasionado por la tecnología y las novedades que surgen con el paso del tiempo. Poseo amplia experiencia en el uso de equipos de cómputo tanto a nivel de software como hardware. Me encuentro cursando una carrera universitaria con un total de 18 clases aprobadas.',
+    'Soy un profesional con más de 4 años de experiencia, apasionado por la tecnología y las novedades que surgen con el paso del tiempo. Poseo amplia experiencia en el uso de equipos de cómputo tanto a nivel de software como hardware. Me encuentro cursando una carrera universitaria con un total de 18 clases aprobadas.',
     'Mantengo una actitud proactiva hacia el aprendizaje continuo y afronto nuevos desafíos con determinación, orientado al desarrollo personal y la mejora constante.',
   ],
   // Formato compatible con <LineaTiempo />: puesto, lugar, periodo (chip) y detalle
