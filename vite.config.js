@@ -7,8 +7,8 @@ const pagina = (nombre) => resolve(import.meta.dirname, `${nombre}.html`)
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  // Rutas relativas para que funcione en GitHub Pages (racingsoul28.github.io/portafolio-virtual/)
-  base: './',
+  // El sitio arranca en /portafolio/ (localhost:5173/portafolio/ y racingsoul28.github.io/portafolio/)
+  base: '/portafolio/',
   build: {
     rolldownOptions: {
       input: {
