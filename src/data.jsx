@@ -96,6 +96,36 @@ export const proyectos = [
     categoria: 'Proyectos de desarrollo',
     items: [
       {
+        titulo: 'PGMZ · Sistema de inventario y punto de venta',
+        icono: img('projects/pgmz/icono.svg'),
+        etiquetas: ['React', 'Claude Code', 'Inventario', 'Punto de venta'],
+        descripcion: [
+          <>
+            Sistema de gestión y control de inventario pensado para <em>pulperías, tiendas y negocios locales</em>.
+            Lo desarrollé con <em>Claude Code</em> como asistente de programación, desde el diseño de los módulos hasta
+            la interfaz.
+          </>,
+          <>
+            Incluye punto de venta con lector de código de barras, emisión de facturas con CAI y cálculo de ISV, control
+            de caja por turnos, compras a proveedores, existencias por sucursal con alertas de productos por reponer,
+            catálogos de productos y clientes, usuarios con permisos por rol y reportes exportables a Excel.
+          </>,
+          <>
+            La demo corre completa en el navegador con datos de ejemplo. Ingrese con <em>admin / admin123</em> o{' '}
+            <em>cajero / cajero123</em>.
+          </>,
+        ],
+        galeria: [
+          { titulo: 'Panel de inicio', src: img('projects/pgmz/inicio.png') },
+          { titulo: 'Punto de venta', src: img('projects/pgmz/ventas.png') },
+          { titulo: 'Factura', src: img('projects/pgmz/factura.png') },
+          { titulo: 'Inventario', src: img('projects/pgmz/inventario.png') },
+          { titulo: 'Caja', src: img('projects/pgmz/caja.png') },
+          { titulo: 'Reportes', src: img('projects/pgmz/reportes.png') },
+        ],
+        enlace: { texto: 'Ver demo de PGMZ', url: 'https://racingsoul28.github.io/pgmz-demo/' },
+      },
+      {
         titulo: 'Módulo de generación de correspondencia',
         icono: img('projects/modulo.png'),
         etiquetas: ['VBA', 'Access', 'SQL Server', 'Outlook'],
